@@ -29,3 +29,13 @@ Lista de tarefas
 [Acesse meu Github] (https://guilhermesepulveda)
 
 
+Tabela
+Num | Nome | Nota
+---|---|---
+1 | Guilherme | 8,5
+2 | Breno | 9,o
+Terminou a tabela
+
+Olá, pequeno gafanhoto 🖖 
+
+
