@@ -24,3 +24,8 @@ Lista de tarefas
  -[] Receber pagamento
   
    
+![OctorCat](https://github.com/user-attachments/assets/396e4385-5a7e-4dde-89f8-e368a3fd550c)
+
+[Acesse meu Github] (https://guilhermesepulveda)
+
+
